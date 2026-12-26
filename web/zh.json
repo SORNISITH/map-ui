@@ -1,0 +1,15 @@
+{
+  "Pin location": "标记位置",
+  "This location": "当前位置",
+  "Cancel": "取消",
+  "Save this place": "保存此位置",
+  "Move the map until the pin is on your house.": "移动地图，直到图钉落在您的房子上。",
+  "Is the pin on your house? Then save it.": "图钉在您的房子上吗？如果是，请保存。",
+  "Come closer until you see your house.": "请放大，直到看见您的房子。",
+  "We look for you…": "正在查找您的位置…",
+  "We only found your area. Move the map to your house.": "只找到您所在的区域。请将地图移到您的房子。",
+  "We only found your area. Please write the address.": "只找到您所在的区域。请填写地址。",
+  "We cannot see your place. Allow it in the browser, or move the map.": "无法获取您的位置。请在浏览器中允许，或移动地图。",
+  "The map does not open here. Use “This location”.": "地图无法在此打开。请使用“当前位置”。",
+  "We found your place.": "已找到您的位置。"
+}

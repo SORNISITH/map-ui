@@ -1,0 +1,15 @@
+{
+  "Pin location": "ដៅទីតាំង",
+  "This location": "ទីតាំងនេះ",
+  "Cancel": "បោះបង់",
+  "Save this place": "រក្សាទុកទីតាំងនេះ",
+  "Move the map until the pin is on your house.": "រំកិលផែនទីរហូតដល់ម្ជុលនៅលើផ្ទះរបស់អ្នក។",
+  "Is the pin on your house? Then save it.": "តើម្ជុលនៅលើផ្ទះរបស់អ្នកហើយឬនៅ? បើត្រូវ សូមរក្សាទុក។",
+  "Come closer until you see your house.": "សូមពង្រីកផែនទីរហូតដល់ឃើញផ្ទះរបស់អ្នក។",
+  "We look for you…": "យើងកំពុងរកទីតាំងរបស់អ្នក…",
+  "We only found your area. Move the map to your house.": "យើងរកឃើញតែតំបន់របស់អ្នក។ សូមរំកិលផែនទីទៅផ្ទះរបស់អ្នក។",
+  "We only found your area. Please write the address.": "យើងរកឃើញតែតំបន់របស់អ្នក។ សូមសរសេរអាសយដ្ឋាន។",
+  "We cannot see your place. Allow it in the browser, or move the map.": "យើងមិនអាចមើលឃើញទីតាំងរបស់អ្នកទេ។ សូមអនុញ្ញាតក្នុងកម្មវិធីរុករក ឬរំកិលផែនទី។",
+  "The map does not open here. Use “This location”.": "ផែនទីមិនបើកនៅទីនេះទេ។ សូមប្រើ «ទីតាំងនេះ»។",
+  "We found your place.": "យើងរកឃើញទីតាំងរបស់អ្នកហើយ។"
+}
