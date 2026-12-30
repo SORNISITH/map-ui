@@ -1,5 +1,7 @@
 # map-ui: Choose a place on a map
 
+**[Example](https://sornisith.github.io/example/map-ui)**
+
 A window where a person pins a place: with the position of the phone, or by moving the map. Your page gets the latitude and longitude and a link for map apps. The map comes from [OpenFreeMap](https://openfreemap.org), free and without a key.
 
 ## Configuration
