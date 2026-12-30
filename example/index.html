@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>map-ui example</title>
+<style>
+body{margin:0;padding:1rem;font:16px/1.5 var(--nz-font,system-ui,sans-serif);background:var(--nz-bg,#f2f2f2);color:var(--nz-text,#222)}
+main{max-width:46rem;margin:auto;display:grid;gap:1rem}
+.bar{display:flex;justify-content:flex-end}
+.card{background:var(--nz-panel,#fff);border:var(--nz-border,1px solid #ccc);border-radius:var(--nz-round,0);padding:1rem;box-shadow:var(--nz-shadow,none)}
+button,input,select{font:inherit;padding:.4rem .6rem;border:1px solid var(--nz-line,#ccc);background:var(--nz-panel,#fff);color:var(--nz-text,#222);border-radius:var(--nz-round,0)}
+button{background:var(--nz-primary,#1f5fa8);color:var(--nz-on-primary,#fff);border-color:var(--nz-primary,#1f5fa8);cursor:pointer}
+a{color:var(--nz-primary,#1f5fa8)}
+</style>
+</head>
+<body>
+<main>
+<div class="bar">
+  <label>Theme <select onchange="location='/?theme='+this.value"><option value="">Default</option>{{range .Themes}}<option value="{{.Name}}" {{if eq .Name $.Theme.Name}}selected{{end}}>{{.Name}}</option>{{end}}</select></label>
+</div>
+<h1>map-ui</h1>
+<p>Location picker served from <code>/map/pin.js</code>.</p>
+<div class="card">
+  <p>
+    <input id="point" value="11.55640,104.92820" placeholder="lat,lng">
+    <button type="button" id="pick">Pick location</button>
+  </p>
+  <p id="out"></p>
+</div>
+</main>
+<script type="module">
+import { pick, link } from '/map/pin.js'
+const point = document.getElementById('point')
+const out = document.getElementById('out')
+const show = (val) => {
+  if (!val) { out.textContent = 'Cancelled'; return }
+  point.value = val
+  const a = document.createElement('a')
+  a.href = link(val)
+  a.target = '_blank'
+  a.rel = 'noopener'
+  a.textContent = 'Open ' + val + ' in Google Maps'
+  out.replaceChildren(a)
+}
+document.getElementById('pick').onclick = async () => show(await pick({ point: point.value }))
+show(point.value)
+</script>
+</body>
+</html>
